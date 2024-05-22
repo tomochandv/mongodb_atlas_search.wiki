@@ -13,4 +13,5 @@ Atlas Search
 그래서 아주 간단하게 해당 문서를 만들어 도움이 되고자 합니다.
 
 1. [도입이유](https://github.com/tomochandv/mongodb_atlas_search/wiki/Atals-search-%EB%8F%84%EC%9E%85-%EC%9D%B4%EC%9C%A0)
-2. [시작하기](https://github.com/tomochandv/mongodb_atlas_search/wiki/Atals-Search-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
+2. [Mongodb Atlas 시작하기](https://github.com/tomochandv/mongodb_atlas_search/wiki/Atals-%EC%B2%98%EC%9D%8C%EC%8B%9C%EC%9E%91)
+3. [Search 시작하기](https://github.com/tomochandv/mongodb_atlas_search/wiki/Atals-Search-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
